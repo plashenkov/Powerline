@@ -2,7 +2,7 @@
 
 prompt() {
   local label="\h"
-  local color=30 # 30 green, 131 red
+  local color=30 # 30 green, 131 red, 96 lilac
   local bold=1
 
   prompt_part() { PS1+="\[\e[$2;38;5;$3;48;5;${4}m\] $1 \[\e[;38;5;$4${5+;48;5;$5}m\]"; }
